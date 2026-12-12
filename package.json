@@ -1,0 +1,9 @@
+{
+  "name": "kopilochka-finance-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "vite build", "lint": "oxlint ."},
+  "dependencies": {"@vitejs/plugin-react": "latest", "vite": "latest", "react": "^19.0.0", "react-dom": "^19.0.0", "react-router-dom": "^7.0.0"},
+  "devDependencies": {"oxlint": "latest"}
+}
